@@ -1,6 +1,15 @@
-__pycache__/
-.ipynb_checkpoints/
-*.dll
-*.mp4
-*.log
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local environment and logs
 .env
+.env.*
+*.log

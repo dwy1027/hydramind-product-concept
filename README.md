@@ -1,12 +1,27 @@
-# HydraMind 鈥?smart hydration product concept
+# HydraMind — smart hydration product concept
 
-Academic team proposal, not an implemented AI or IoT product. Proposed water-level sensing, Bluetooth connectivity, adaptive reminders, a mobile dashboard and health-platform integration. The pitch outlines an eight-month roadmap and estimated EUR 5,500 budget. The supplied presentation is evidence of product planning, not implementation or measured health outcomes.
+HydraMind is an academic team product proposal for a connected hydration aid. This repository holds a written summary of that concept. It is not an implemented AI or IoT product.
 
-CV: Academic product concept exploring AI-assisted hydration, connected sensors, mobile UX, project planning and cost estimation.
+## What the concept proposes
 
-Original slides are retained separately pending team permission; this repository contains a summary only.
+The proposal describes:
 
+- Water-level sensing
+- Bluetooth connectivity
+- Adaptive reminders
+- A mobile dashboard
+- Health-platform integration
 
-Portfolio maintainer: Wenyu Dong
+The pitch outlines an eight-month roadmap and an estimated EUR 5,500 budget. Those figures are planning estimates from the original pitch.
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. 
+## Technology
+
+No application code, firmware, mobile app, hardware design, or slide deck is included. The items above are proposed product features from the academic concept. There is no working stack to build from this repository.
+
+## How to use this repository
+
+There is nothing to build or run. The repository currently contains this README and a `.gitignore`.
+
+## Status
+
+Unfinished as a software or hardware project. The original presentation is not included here, so this README is the only record of the concept in the repository. No prototype, measured health outcomes, or implementation evidence is present.
